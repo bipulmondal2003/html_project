@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+
+<body>
+    <h1>From practice</h1>
+
+    <form action="" method="get" oninput="result.value= Number(a.value)+Number(b.value)">
+
+        <label for="uname">Enter Username: </label>
+        <input type="text" id="uname" name="username" value="name" size="60" maxlength="5" placeholder="Enter name.." required>
+        <br>
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" name="pass" autofocus>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="emailid">
+        <br>
+
+        <input list="Course">
+        <datalist id="Course">
+            <option value="B.tech"></option>
+            <option value="BCA"></option>
+            <option value="MCA"></option>
+            <option value="B.com"></option>
+        </datalist>
+
+        <p>Addition of two numbers:</p>
+        <input type="number" name="a" id="a" value="0">
+        +
+        <input type="number" name="b" id="b" value="0">
+        <output name="result"></output>
+
+        <p>Choose Course: </p>
+        <input type="radio" id="btech" name="course" value="B.tech" checked>
+        <label for="btech">B.tech</label>
+        <input type="radio" id="bca" name="course" value="BCA">
+        <label for="bca">BCA</label>
+        <input type="radio" id="mba" name="course" value="MBA">
+        <label for="mca">MCA</label>
+
+
+        <p>Choose hobby: </p>
+        <input type="checkbox" id="cooking" name="cooking" value="cooking">
+        <label for="cooking">Cooking</label>
+        <input type="checkbox" id="reading" name="reading" value="reading">
+        <label for="reading">Reading</label>
+        <input type="checkbox" id="singing" name="singing" value="singing">
+        <label for="singing">Singing</label>
+
+        <input type="date" name="dateid" id="dateid">
+        <br>
+        <input type="time" name="timeid" id="timeid">
+        <br>
+        <input type="color" name="colorid" id="colorid">
+        <br>
+        <input type="range" name="rangeid" id="rangeid" max="0" min="20">
+        <br>
+        <input type="url" name="urlid" id="urlid" placeholder="Enter url">
+        <br>
+        <input type="tel" name="telid" id="telid">
+        <br>
+        <input type="search" name="search" id="search">
+        <br>
+        <input type="number" name="numberid" id="numberid" max="45" min="3" step="4">
+        <br>
+
+        <p>Write Review: </p>
+        <textarea name="Review" id="review" rows="8" cols="50">Good Morning</textarea>
+
+        <br>
+        <p>choose state: </p>
+        <select name="state" id="state" size="2" multiple>
+
+            <option value="punjab">Punjab</option>
+            <option value="himachal" selected>Himachal Pradesh</option>
+            <option value="kerala">Kerala</option>
+        </select>
+        <br>
+
+        <label for="filefild">Select File</label>
+        <input type="file" name="filefild" id="filefild" accept="application/pd">
+
+        <input type="submit" name="submitbtn" id="submitbtn">
+        <input type="reset" name="resetbtn" id="resetbtn">
+
+        <input type="image" name="imagebtn" id="imagebtn" src="/image/image.png" width="100" height="100">
+    </form>
+</body>
+
+</html>
